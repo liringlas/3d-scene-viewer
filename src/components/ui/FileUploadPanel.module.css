@@ -1,0 +1,22 @@
+.dropzone {
+  border: 2px dashed var(--mantine-color-dark-4);
+  border-radius: var(--mantine-radius-md);
+  background: rgba(255, 255, 255, 0.02);
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.dropzone:hover {
+  border-color: var(--mantine-color-accent-5);
+  background: rgba(95, 124, 183, 0.06);
+}
+
+.dropzone[data-accept] {
+  border-color: var(--mantine-color-teal-5);
+  background: rgba(32, 201, 151, 0.08);
+}
+
+.dropzone[data-reject] {
+  border-color: var(--mantine-color-red-5);
+  background: rgba(255, 107, 107, 0.08);
+}
